@@ -1,0 +1,5 @@
+[core]
+	excludesfile = /settings/.global_gitignore
+
+[push]
+        autoSetupRemote = true
